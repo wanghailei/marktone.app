@@ -1,22 +1,22 @@
 {
-	"version": "0.94.1",
+	"version": "0.95.1",
 	"notes": "https://marktone.app/download/",
-	"changes": "**New since 0.92.0**\n- Move between Markdown table cells with `Tab` (next cell, wrapping to the next row), `Shift+Tab` (previous cell, wrapping to the previous row) and `Enter` (directly below), keeping input-method preedit intact and preserving `Tab` indentation in list items.\n- Align any table column left, centred or right directly from the keyboard or menu while keeping the table grid steady.\n- On Wayland (including Hyprland), opening a side panel now waits for compositor confirmation before sizing the window, preventing mis-sized frames when the window grows for a panel.",
+	"changes": "**New in 0.95.1 — macOS first-launch warning**\n- **macOS (Apple silicon):** This build is ad hoc signed, not signed with an Apple Developer ID or notarised. Gatekeeper may block it. If you downloaded it from the official release and trust the source, dismiss the warning, go to **System Settings → Privacy & Security**, find the message that Marktone was blocked, and choose **Open Anyway**. Confirm **Open Anyway** and authenticate if prompted. This approves only Marktone; leave Gatekeeper enabled. [Apple’s first-launch guidance](https://support.apple.com/en-us/102445).\n\n**New in 0.95.1 — editing**\n- Press `Shift+Enter` to start a new line within the same paragraph, without adding paragraph spacing. The caret moves to the new line, and one Undo restores the original line.\n- Use `Tab` to nest a list item under the preceding item, or `Shift+Tab` to move it one level out. `Backspace` at the start of an item outdents it if it is nested, or takes it out of the list if it is already at the outermost level.",
 	"assets": {
 		"macos-arm64": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.94.1/Marktone-arm64.dmg",
-			"sha256": "2501fbc2149abf0cde1c66a153dc1bd87b6a88dd0a9c69461fee47369d3d2ed9",
-			"size": 18632642
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.95.1/Marktone-arm64.dmg",
+			"sha256": "3d83e928a96cb93c68ce68607d445f51af4bdcab1dd8017be8a786ee68c52bda",
+			"size": 18699506
 		},
 		"linux-x86_64-appimage": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.94.1/Marktone-x86_64.AppImage",
-			"sha256": "2db6b8a4b17dafc5eca2be0b701d19de8eb3d98954b6d91cfe0951c34d9444bf",
-			"size": 23751160
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.95.1/Marktone-x86_64.AppImage",
+			"sha256": "a94a96273e3b931f41c9e542d0540d857f39bedb70398e7a7b24d498c87b27a0",
+			"size": 23583224
 		},
 		"linux-x86_64-tar": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.94.1/Marktone-x86_64.tar.gz",
-			"sha256": "4961038dacc7014e7e1907ba123307fb7dc52ee97e711f6716cadcd118345fd0",
-			"size": 25034030
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.95.1/Marktone-x86_64.tar.gz",
+			"sha256": "cecc6a32aa61aa793c78750cf4835514a0486df88cfc25494517448761caa780",
+			"size": 24777360
 		}
 	}
 }

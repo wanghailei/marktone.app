@@ -21,16 +21,19 @@
 
 		<section>
 			<h2>Download</h2>
-			<p class="muted">Version 0.94.1</p>
-			<p><strong>New since 0.92.0</strong></p>
+			<p class="muted">Version 0.95.1</p>
+			<p><strong>New in 0.95.1 — macOS first-launch warning</strong></p>
 			<ul>
-				<li>Move between Markdown table cells with <code>Tab</code> (next cell, wrapping to the next row), <code>Shift+Tab</code> (previous cell, wrapping to the previous row) and <code>Enter</code> (directly below), keeping input-method preedit intact and preserving <code>Tab</code> indentation in list items.</li>
-				<li>Align any table column left, centred or right directly from the keyboard or menu while keeping the table grid steady.</li>
-				<li>On Wayland (including Hyprland), opening a side panel now waits for compositor confirmation before sizing the window, preventing mis-sized frames when the window grows for a panel.</li>
+				<li><strong>macOS (Apple silicon):</strong> This build is ad hoc signed, not signed with an Apple Developer ID or notarised. Gatekeeper may block it. If you downloaded it from the official release and trust the source, dismiss the warning, go to <strong>System Settings → Privacy &amp; Security</strong>, find the message that Marktone was blocked, and choose <strong>Open Anyway</strong>. Confirm <strong>Open Anyway</strong> and authenticate if prompted. This approves only Marktone; leave Gatekeeper enabled. <a href="https://support.apple.com/en-us/102445">Apple’s first-launch guidance</a>.</li>
+			</ul>
+			<p><strong>New in 0.95.1 — editing</strong></p>
+			<ul>
+				<li>Press <code>Shift+Enter</code> to start a new line within the same paragraph, without adding paragraph spacing. The caret moves to the new line, and one Undo restores the original line.</li>
+				<li>Use <code>Tab</code> to nest a list item under the preceding item, or <code>Shift+Tab</code> to move it one level out. <code>Backspace</code> at the start of an item outdents it if it is nested, or takes it out of the list if it is already at the outermost level.</li>
 			</ul>
 
 			<h3>macOS (Apple silicon)</h3>
-			<p><a href="https://github.com/wanghailei/marktone.app/releases/download/v0.94.1/Marktone-arm64.dmg">↓ Marktone-arm64.dmg</a> <span class="muted">18.6 MB · <a href="https://github.com/wanghailei/marktone.app/releases/download/v0.94.1/Marktone-arm64.dmg.sha256">SHA-256</a></span></p>
+			<p><a href="https://github.com/wanghailei/marktone.app/releases/download/v0.95.1/Marktone-arm64.dmg">↓ Marktone-arm64.dmg</a> <span class="muted">18.7 MB · <a href="https://github.com/wanghailei/marktone.app/releases/download/v0.95.1/Marktone-arm64.dmg.sha256">SHA-256</a></span></p>
 			<p>Open the <code>.dmg</code> and drag Marktone into Applications. Marktone is ad hoc signed and not notarised by Apple. macOS may block the first launch.</p>
 
 			<h3>Linux (x86-64)</h3>
@@ -45,8 +48,8 @@
 				<button type="button" class="copy" aria-label="Copy the uninstall line" hidden><svg class="copy-sheets" viewBox="0 0 16 16" aria-hidden="true"><rect x="5.5" y="5.5" width="8" height="8"/><path d="M10.5 3.5v-1h-8v8h1"/></svg><svg class="copy-done" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.5 3.5 6.5-8"/></svg><span class="copy-hint" aria-hidden="true"></span></button>
 			</div>
 			<p>Or download a package:</p>
-			<p><a href="https://github.com/wanghailei/marktone.app/releases/download/v0.94.1/Marktone-x86_64.AppImage">↓ Marktone-x86_64.AppImage</a> <span class="muted">23.8 MB · <a href="https://github.com/wanghailei/marktone.app/releases/download/v0.94.1/Marktone-x86_64.AppImage.sha256">SHA-256</a></span><br>For a portable copy, make it executable with <code>chmod +x Marktone-x86_64.AppImage</code>, then run it. To install the AppImage with a menu entry and Markdown file associations, use <code>curl -fsSL https://marktone.app/install.sh | sh -s -- --appimage</code>.</p>
-			<p><a href="https://github.com/wanghailei/marktone.app/releases/download/v0.94.1/Marktone-x86_64.tar.gz">↓ Marktone-x86_64.tar.gz</a> <span class="muted">25.0 MB · <a href="https://github.com/wanghailei/marktone.app/releases/download/v0.94.1/Marktone-x86_64.tar.gz.sha256">SHA-256</a></span><br>Unpack it and run <code>marktone</code> in the unpacked folder; its desktop file and icon are beside it.</p>
+			<p><a href="https://github.com/wanghailei/marktone.app/releases/download/v0.95.1/Marktone-x86_64.AppImage">↓ Marktone-x86_64.AppImage</a> <span class="muted">23.6 MB · <a href="https://github.com/wanghailei/marktone.app/releases/download/v0.95.1/Marktone-x86_64.AppImage.sha256">SHA-256</a></span><br>For a portable copy, make it executable with <code>chmod +x Marktone-x86_64.AppImage</code>, then run it. To install the AppImage with a menu entry and Markdown file associations, use <code>curl -fsSL https://marktone.app/install.sh | sh -s -- --appimage</code>.</p>
+			<p><a href="https://github.com/wanghailei/marktone.app/releases/download/v0.95.1/Marktone-x86_64.tar.gz">↓ Marktone-x86_64.tar.gz</a> <span class="muted">24.8 MB · <a href="https://github.com/wanghailei/marktone.app/releases/download/v0.95.1/Marktone-x86_64.tar.gz.sha256">SHA-256</a></span><br>Unpack it and run <code>marktone</code> in the unpacked folder; its desktop file and icon are beside it.</p>
 		</section>
 
 		<section>
