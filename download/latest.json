@@ -1,22 +1,22 @@
 {
-	"version": "0.91.2",
+	"version": "0.91.3",
 	"notes": "https://marktone.app/download/",
-	"changes": "**New since 0.90.3**\n- In Edit, paragraphs and headings keep their line breaks when you move the caret, so text no longer jumps when you click into or out of it. Read mode and exported files are unchanged by this fix.\n- Clicking in a gutter no longer moves the caret or clears your selection. Editing blank lines near headings, lists and quotes is more predictable: Enter and Delete keep the surrounding Markdown structure intact in cases where it previously shifted or lost its markers.\n- Find and Replace fields are underlined, Settings switches and sliders are easier to distinguish, and the Files, Outline and Settings icons show which panels are open.",
+	"changes": "**New since 0.91.2**\n- File-open errors now appear in the footer notification line beside the Update icon, in the interface font and failure accent colour (maroon in Day, khaki in Night), rather than inside the document canvas. Opening a missing or unreadable file in a new window now leaves a usable blank document instead of an empty error page, and clicking a missing or unreadable file in the sidebar keeps your current document open without asking to save it first.",
 	"assets": {
 		"macos-arm64": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.91.2/Marktone-arm64.dmg",
-			"sha256": "35768d4f22198e4f3aedd78425527acc50c2262a7c4b1161715aa8d0293ec73f",
-			"size": 18616330
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.91.3/Marktone-arm64.dmg",
+			"sha256": "7b61f28e02a39d608d2d0111cbb5b3e113cee9604187b959ddb9ce9346741d68",
+			"size": 18619328
 		},
 		"linux-x86_64-appimage": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.91.2/Marktone-x86_64.AppImage",
-			"sha256": "9083841313191537fefcbf80b51aa8c573b18d3d3e60f280675d3444fe8853c3",
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.91.3/Marktone-x86_64.AppImage",
+			"sha256": "774d5122785a70917a198b14c1d4b8fc3ceda7921ac3b8c2f5f46c81a6f4256e",
 			"size": 23796216
 		},
 		"linux-x86_64-tar": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.91.2/Marktone-x86_64.tar.gz",
-			"sha256": "d7019ed62f48247aa9317ab2583af260c74db96209f855042edfb3bd7945fc54",
-			"size": 25006532
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.91.3/Marktone-x86_64.tar.gz",
+			"sha256": "dfd7e8b99c5f78fd08897754d166bb77847519cf2b7f9028fbe61874b4543b21",
+			"size": 25003697
 		}
 	}
 }
