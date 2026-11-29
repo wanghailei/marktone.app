@@ -1,22 +1,22 @@
 {
-	"version": "0.91.3",
+	"version": "0.92.0",
 	"notes": "https://marktone.app/download/",
-	"changes": "**New since 0.91.2**\n- File-open errors now appear in the footer notification line beside the Update icon, in the interface font and failure accent colour (maroon in Day, khaki in Night), rather than inside the document canvas. Opening a missing or unreadable file in a new window now leaves a usable blank document instead of an empty error page, and clicking a missing or unreadable file in the sidebar keeps your current document open without asking to save it first.",
+	"changes": "**New since 0.91.3**\n- Pressing Tab inside a list item now indents it into a nested list under the preceding item, so you can start a sub-item directly after pressing Enter. Numbered lists automatically restart at `1.` / `1)` (or continue an existing nested numbered list), continuation lines and nested sub-items move together, one Undo restores the previous level, and pressing Tab in the first item of a list leaves it unchanged.",
 	"assets": {
 		"macos-arm64": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.91.3/Marktone-arm64.dmg",
-			"sha256": "7b61f28e02a39d608d2d0111cbb5b3e113cee9604187b959ddb9ce9346741d68",
-			"size": 18619328
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.92.0/Marktone-arm64.dmg",
+			"sha256": "1c17f31897f14e0c3edc327f94273942ec97f7d652750135c6b9499b170745b5",
+			"size": 18634389
 		},
 		"linux-x86_64-appimage": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.91.3/Marktone-x86_64.AppImage",
-			"sha256": "774d5122785a70917a198b14c1d4b8fc3ceda7921ac3b8c2f5f46c81a6f4256e",
-			"size": 23796216
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.92.0/Marktone-x86_64.AppImage",
+			"sha256": "4ed3e1be05d598cb0fed6693f8d1ed67af421ba9fe8d980429cfb760443622c7",
+			"size": 23792120
 		},
 		"linux-x86_64-tar": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.91.3/Marktone-x86_64.tar.gz",
-			"sha256": "dfd7e8b99c5f78fd08897754d166bb77847519cf2b7f9028fbe61874b4543b21",
-			"size": 25003697
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.92.0/Marktone-x86_64.tar.gz",
+			"sha256": "fb14084a00d272194fde59580d74509df0517e79564dbab2aeddcba7b34d5b23",
+			"size": 25022283
 		}
 	}
 }
