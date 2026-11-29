@@ -1,7 +1,7 @@
 {
 	"version": "0.91.2",
 	"notes": "https://marktone.app/download/",
-	"changes": "**New since 0.90.3**",
+	"changes": "**New since 0.90.3**\n- In Edit, paragraphs and headings keep their line breaks when you move the caret, so text no longer jumps when you click into or out of it. Read mode and exported files are unchanged by this fix.\n- Clicking in a gutter no longer moves the caret or clears your selection. Editing blank lines near headings, lists and quotes is more predictable: Enter and Delete keep the surrounding Markdown structure intact in cases where it previously shifted or lost its markers.\n- Find and Replace fields are underlined, Settings switches and sliders are easier to distinguish, and the Files, Outline and Settings icons show which panels are open.",
 	"assets": {
 		"macos-arm64": {
 			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.91.2/Marktone-arm64.dmg",
