@@ -1,22 +1,22 @@
 {
-	"version": "0.92.0",
+	"version": "0.94.1",
 	"notes": "https://marktone.app/download/",
-	"changes": "**New since 0.91.3**\n- Pressing Tab inside a list item now indents it into a nested list under the preceding item, so you can start a sub-item directly after pressing Enter. Numbered lists automatically restart at `1.` / `1)` (or continue an existing nested numbered list), continuation lines and nested sub-items move together, one Undo restores the previous level, and pressing Tab in the first item of a list leaves it unchanged.",
+	"changes": "**New since 0.92.0**\n- Move between Markdown table cells with `Tab` (next cell, wrapping to the next row), `Shift+Tab` (previous cell, wrapping to the previous row) and `Enter` (directly below), keeping input-method preedit intact and preserving `Tab` indentation in list items.\n- Align any table column left, centred or right directly from the keyboard or menu while keeping the table grid steady.\n- On Wayland (including Hyprland), opening a side panel now waits for compositor confirmation before sizing the window, preventing mis-sized frames when the window grows for a panel.",
 	"assets": {
 		"macos-arm64": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.92.0/Marktone-arm64.dmg",
-			"sha256": "1c17f31897f14e0c3edc327f94273942ec97f7d652750135c6b9499b170745b5",
-			"size": 18634389
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.94.1/Marktone-arm64.dmg",
+			"sha256": "2501fbc2149abf0cde1c66a153dc1bd87b6a88dd0a9c69461fee47369d3d2ed9",
+			"size": 18632642
 		},
 		"linux-x86_64-appimage": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.92.0/Marktone-x86_64.AppImage",
-			"sha256": "4ed3e1be05d598cb0fed6693f8d1ed67af421ba9fe8d980429cfb760443622c7",
-			"size": 23792120
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.94.1/Marktone-x86_64.AppImage",
+			"sha256": "2db6b8a4b17dafc5eca2be0b701d19de8eb3d98954b6d91cfe0951c34d9444bf",
+			"size": 23751160
 		},
 		"linux-x86_64-tar": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.92.0/Marktone-x86_64.tar.gz",
-			"sha256": "fb14084a00d272194fde59580d74509df0517e79564dbab2aeddcba7b34d5b23",
-			"size": 25022283
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.94.1/Marktone-x86_64.tar.gz",
+			"sha256": "4961038dacc7014e7e1907ba123307fb7dc52ee97e711f6716cadcd118345fd0",
+			"size": 25034030
 		}
 	}
 }
