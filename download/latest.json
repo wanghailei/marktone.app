@@ -1,22 +1,22 @@
 {
-	"version": "0.98.0",
+	"version": "0.99.1",
 	"notes": "https://marktone.app/download/",
-	"changes": "**New in 0.98.0**\n- **Give long headings more room without widening paragraphs.** In Settings → Content → Heading width, choose 50% to 100% of the text column in 10-point steps. The 60% default preserves your existing layout. One setting covers H1–H6 in Day and Night, on screen and in HTML and PDF exports.\n- **Pick separate accents for Day and Night.** In Settings → Interface → Accent colour, click either square to see 12 swatches. Hover to preview in your document; move away to restore the saved look. Click to save without switching themes, or pick the first swatch to restore the original colour. HTML and PDF use the saved Day accent.",
+	"changes": "",
 	"assets": {
 		"macos-arm64": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.98.0/Marktone-arm64.dmg",
-			"sha256": "d1e825ee5911612d61f43c8e751559ef38b38b3661eb916a6165ebc0c4ac28f1",
-			"size": 18693194
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.99.1/Marktone-arm64.dmg",
+			"sha256": "51f86039d41263ec8173406cb91265f3714eb40f0263d889ccf2177422c87b98",
+			"size": 18697980
 		},
 		"linux-x86_64-appimage": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.98.0/Marktone-x86_64.AppImage",
-			"sha256": "314c5da3f3e09182ae508ee0bfbaa55f5fbbfa3a0a4861479bdeb04800fcace6",
-			"size": 23788024
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.99.1/Marktone-x86_64.AppImage",
+			"sha256": "389b8a04fe34197d33ae2548d1c56811413f81437602edfe26b96e8cb7a6710a",
+			"size": 23554552
 		},
 		"linux-x86_64-tar": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.98.0/Marktone-x86_64.tar.gz",
-			"sha256": "ac2979422e78b1e05333ae3d657a73835db22cf50372709d8a0b2dd4c7024da5",
-			"size": 25042821
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.99.1/Marktone-x86_64.tar.gz",
+			"sha256": "cc902e617c21ae7b63224899c5413981a09cf2b84054665cfc8565bade56252e",
+			"size": 24757462
 		}
 	}
 }
