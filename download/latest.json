@@ -1,22 +1,22 @@
 {
-	"version": "0.95.1",
+	"version": "0.95.3",
 	"notes": "https://marktone.app/download/",
-	"changes": "**New in 0.95.1 — macOS first-launch warning**\n- **macOS (Apple silicon):** This build is ad hoc signed, not signed with an Apple Developer ID or notarised. Gatekeeper may block it. If you downloaded it from the official release and trust the source, dismiss the warning, go to **System Settings → Privacy & Security**, find the message that Marktone was blocked, and choose **Open Anyway**. Confirm **Open Anyway** and authenticate if prompted. This approves only Marktone; leave Gatekeeper enabled. [Apple’s first-launch guidance](https://support.apple.com/en-us/102445).\n\n**New in 0.95.1 — editing**\n- Press `Shift+Enter` to start a new line within the same paragraph, without adding paragraph spacing. The caret moves to the new line, and one Undo restores the original line.\n- Use `Tab` to nest a list item under the preceding item, or `Shift+Tab` to move it one level out. `Backspace` at the start of an item outdents it if it is nested, or takes it out of the list if it is already at the outermost level.",
+	"changes": "",
 	"assets": {
 		"macos-arm64": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.95.1/Marktone-arm64.dmg",
-			"sha256": "3d83e928a96cb93c68ce68607d445f51af4bdcab1dd8017be8a786ee68c52bda",
-			"size": 18699506
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.95.3/Marktone-arm64.dmg",
+			"sha256": "1a743fc25891edd38ef17be758a3322129d2c9a3d391c25a5c195fba7e3b893e",
+			"size": 18710507
 		},
 		"linux-x86_64-appimage": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.95.1/Marktone-x86_64.AppImage",
-			"sha256": "a94a96273e3b931f41c9e542d0540d857f39bedb70398e7a7b24d498c87b27a0",
-			"size": 23583224
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.95.3/Marktone-x86_64.AppImage",
+			"sha256": "89f655cbc242536c5139476543e56267f1faef502bccdfaa8f6f48ebc335c641",
+			"size": 23525880
 		},
 		"linux-x86_64-tar": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.95.1/Marktone-x86_64.tar.gz",
-			"sha256": "cecc6a32aa61aa793c78750cf4835514a0486df88cfc25494517448761caa780",
-			"size": 24777360
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.95.3/Marktone-x86_64.tar.gz",
+			"sha256": "d7cb29545ba6a6f88ac1276f5c7dfb410aa0d896ef31b1c18e7e8a3810f66a3d",
+			"size": 24739121
 		}
 	}
 }
