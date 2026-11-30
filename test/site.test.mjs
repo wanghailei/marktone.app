@@ -160,6 +160,23 @@ test( "When the feed carries no notes, the pages show the version alone", () => 
 	} )
 } )
 
+test( "When macOS blocks the official DMG on first launch, the download page explains how to approve Marktone alone", () => {
+	withinFolder( ( folder ) => {
+		siteWithFeed( folder ).render()
+
+		for( const page of [ "download/index.html", "index.html" ] ) {
+			const text = readFileSync( join( folder, page ), "utf8" )
+			const macDownload = text.match( /<h3>macOS \(Apple silicon\)<\/h3>([\s\S]*?)<h3>/ )?.[1] ?? ""
+			const guidance = macDownload.split( "macOS may block the first launch." )[1]?.replace( /<[^>]+>/g, "" ) ?? ""
+
+			assert.match( macDownload, /Marktone-arm64\.dmg/, `${ page }: no DMG in the macOS section` )
+			assert.match( guidance, /dismiss the warning.*System Settings → Privacy & Security.*Open Anyway for Marktone/i, `${ page }: no app-specific Open Anyway steps after the macOS warning` )
+			assert.match( guidance, /confirm Open Anyway and authenticate if prompted/i, page )
+			assert.match( guidance, /leave Gatekeeper enabled/i, page )
+		}
+	} )
+} )
+
 test( "When the site is rendered, both pages show Linux's install line and then its uninstall line, above the packages", () => {
 	withinFolder( ( folder ) => {
 		siteWithFeed( folder, { version: "0.42.0" } ).render()
