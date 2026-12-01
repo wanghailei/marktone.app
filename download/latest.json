@@ -1,22 +1,22 @@
 {
-	"version": "0.99.3",
+	"version": "0.100.3",
 	"notes": "https://marktone.app/download/",
 	"changes": "",
 	"assets": {
 		"macos-arm64": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.99.3/Marktone-arm64.dmg",
-			"sha256": "67408b50a8b389a621f72ccc63f5ead62c447b97e9a2a107ddd909700b3ddce5",
-			"size": 18705954
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.100.3/Marktone-arm64.dmg",
+			"sha256": "8c6fd6a641eea6e9373c73bb3a22a626b6316196d1dbe6d8d3cb30973e08991c",
+			"size": 18738081
 		},
 		"linux-x86_64-appimage": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.99.3/Marktone-x86_64.AppImage",
-			"sha256": "14160e183d6a7b8eb27ad4839641114643da7782d17f00dc0eae0b22ab0e73b0",
-			"size": 23816696
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.100.3/Marktone-x86_64.AppImage",
+			"sha256": "bb8421c229280ce7662770f51f3d7bf2697e3876cb0a88652b209c8a0c03efab",
+			"size": 23824888
 		},
 		"linux-x86_64-tar": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.99.3/Marktone-x86_64.tar.gz",
-			"sha256": "26637bef152926152ce0b59932717675435b37ee23082a3011ab3dbb933493ea",
-			"size": 25065141
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.100.3/Marktone-x86_64.tar.gz",
+			"sha256": "b1ca2a4029607fea8ba0bd12d49e827be034434286e43c47ff3910a114e4f6aa",
+			"size": 25056450
 		}
 	}
 }
