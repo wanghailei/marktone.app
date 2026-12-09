@@ -1,22 +1,22 @@
 {
-	"version": "0.102.2",
+	"version": "0.103.0",
 	"notes": "https://marktone.app/download/",
-	"changes": "**New in 0.102.2**\n- Footnote references are now simple superscripts in the editor and in HTML and PDF exports. The grey boxes are gone; footnote numbering and links stay the same.\n- Marktone now bundles OpenMono for regular and bold text, so the default typeface is available without a separate font install.\n- On Wayland, Marktone leaves window decorations to your desktop instead of drawing its own buttons. The Close shortcut and unsaved-changes protection are unchanged. On macOS, the native window controls stay in place and can be hidden in Settings.\n\n**New release verification**\n- Apple silicon macOS: installed the DMG in a clean VM, opened a document, checked HTML and PDF exports, verified saving on native Close, and upgraded from 0.100.5. When one file had been moved, the other reopened and Marktone identified the missing file. The full set of hands-on journeys was not run.\n- Omarchy x86-64: the AppImage and tarball were built and checksummed, but were not run on an x86-64 Omarchy desktop. Linux ARM64 regression tests do not verify those packages.",
+	"changes": "**New in 0.103.0**\n- When you close a document or switch files with unsaved edits, Marktone asks what to do in that document’s window. The prompt follows the Day or Night theme, keeps your edits in view, and defaults to Cancel so Return won’t discard them.\n- Save an unnamed document, keep editing, or explicitly discard it. If a save fails, Marktone shows which file failed and why, so you can retry or save elsewhere. When switching files in the sidebar, the prompt names the file you chose and keeps that choice while you decide.\n\n**Since 0.102.2 — verification**\n- **Apple silicon:** We installed the release DMG, launched Marktone, opened a Markdown file, and exercised the new prompts and real in-app upgrades using a staging feed. We did not verify that “Restarting…” appears, that an existing Dock pin persists, or that the old app reopens if replacement fails after exit.\n- **Linux x86-64:** The AppImage and tarball were checksummed, but installation, desktop launch, document opening and updating on native x86-64 Omarchy were not tested. No `.deb` is available for this release.\n- The automated suites passed on macOS and Linux ARM64. Those results do not cover the native x86-64 desktop journeys.",
 	"assets": {
 		"macos-arm64": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.102.2/Marktone-arm64.dmg",
-			"sha256": "7cfa1a3d0cb3ca01f39e082809d71b8e72ba79d155a7754049b2795b8755ab2f",
-			"size": 14814837
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.103.0/Marktone-arm64.dmg",
+			"sha256": "f643e1798501cdd22994e311bcf46ae80ab3610411a68577b754c8f2ec5e6f36",
+			"size": 14823936
 		},
 		"linux-x86_64-appimage": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.102.2/Marktone-x86_64.AppImage",
-			"sha256": "310227881919083fdc725ceab1ab45b7a2f964015aab5117127f59dd97fc90e7",
-			"size": 20609528
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.103.0/Marktone-x86_64.AppImage",
+			"sha256": "cb37ec032eaac22c7722f79f8f7af6cc7a78b5ffdf8c6d22b4a7613319908dae",
+			"size": 20408824
 		},
 		"linux-x86_64-tar": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.102.2/Marktone-x86_64.tar.gz",
-			"sha256": "f5955f94e8f056ac7c8c42d01d4e0bb7f5abd9d3334d4ff9a1e922cd273694e0",
-			"size": 21436737
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.103.0/Marktone-x86_64.tar.gz",
+			"sha256": "884f99daa4cb6a4c6c0701b9d6ea2625bd8f8a910a19e778257fa4c4d9e1d75b",
+			"size": 21192491
 		}
 	}
 }

@@ -21,21 +21,21 @@
 
 		<section>
 			<h2>Download</h2>
-			<p class="muted">Version 0.102.2</p>
-			<p><strong>New in 0.102.2</strong></p>
+			<p class="muted">Version 0.103.0</p>
+			<p><strong>New in 0.103.0</strong></p>
 			<ul>
-				<li>Footnote references are now simple superscripts in the editor and in HTML and PDF exports. The grey boxes are gone; footnote numbering and links stay the same.</li>
-				<li>Marktone now bundles OpenMono for regular and bold text, so the default typeface is available without a separate font install.</li>
-				<li>On Wayland, Marktone leaves window decorations to your desktop instead of drawing its own buttons. The Close shortcut and unsaved-changes protection are unchanged. On macOS, the native window controls stay in place and can be hidden in Settings.</li>
+				<li>When you close a document or switch files with unsaved edits, Marktone asks what to do in that document’s window. The prompt follows the Day or Night theme, keeps your edits in view, and defaults to Cancel so Return won’t discard them.</li>
+				<li>Save an unnamed document, keep editing, or explicitly discard it. If a save fails, Marktone shows which file failed and why, so you can retry or save elsewhere. When switching files in the sidebar, the prompt names the file you chose and keeps that choice while you decide.</li>
 			</ul>
-			<p><strong>New release verification</strong></p>
+			<p><strong>Since 0.102.2 — verification</strong></p>
 			<ul>
-				<li>Apple silicon macOS: installed the DMG in a clean VM, opened a document, checked HTML and PDF exports, verified saving on native Close, and upgraded from 0.100.5. When one file had been moved, the other reopened and Marktone identified the missing file. The full set of hands-on journeys was not run.</li>
-				<li>Omarchy x86-64: the AppImage and tarball were built and checksummed, but were not run on an x86-64 Omarchy desktop. Linux ARM64 regression tests do not verify those packages.</li>
+				<li><strong>Apple silicon:</strong> We installed the release DMG, launched Marktone, opened a Markdown file, and exercised the new prompts and real in-app upgrades using a staging feed. We did not verify that “Restarting…” appears, that an existing Dock pin persists, or that the old app reopens if replacement fails after exit.</li>
+				<li><strong>Linux x86-64:</strong> The AppImage and tarball were checksummed, but installation, desktop launch, document opening and updating on native x86-64 Omarchy were not tested. No <code>.deb</code> is available for this release.</li>
+				<li>The automated suites passed on macOS and Linux ARM64. Those results do not cover the native x86-64 desktop journeys.</li>
 			</ul>
 
 			<h3>macOS (Apple silicon)</h3>
-			<p><a href="https://github.com/wanghailei/marktone.app/releases/download/v0.102.2/Marktone-arm64.dmg">↓ Marktone-arm64.dmg</a> <span class="muted">14.8 MB · <a href="https://github.com/wanghailei/marktone.app/releases/download/v0.102.2/Marktone-arm64.dmg.sha256">SHA-256</a></span></p>
+			<p><a href="https://github.com/wanghailei/marktone.app/releases/download/v0.103.0/Marktone-arm64.dmg">↓ Marktone-arm64.dmg</a> <span class="muted">14.8 MB · <a href="https://github.com/wanghailei/marktone.app/releases/download/v0.103.0/Marktone-arm64.dmg.sha256">SHA-256</a></span></p>
 			<p>Open the <code>.dmg</code> and drag Marktone into Applications. Marktone is ad hoc signed and not notarised by Apple. macOS may block the first launch.</p>
 			<p>If macOS blocks Marktone, dismiss the warning, go to <strong>System Settings → Privacy & Security</strong>, and choose <strong>Open Anyway</strong> for Marktone. Confirm <strong>Open Anyway</strong> and authenticate if prompted.</p>
 			<p>This approves only Marktone; leave Gatekeeper enabled. <a href="https://support.apple.com/en-us/102445">Apple’s first-launch guidance</a>.</p>
@@ -52,8 +52,8 @@
 				<button type="button" class="copy" aria-label="Copy the uninstall line" hidden><svg class="copy-sheets" viewBox="0 0 16 16" aria-hidden="true"><rect x="5.5" y="5.5" width="8" height="8"/><path d="M10.5 3.5v-1h-8v8h1"/></svg><svg class="copy-done" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.5 3.5 6.5-8"/></svg><span class="copy-hint" aria-hidden="true"></span></button>
 			</div>
 			<p>Or download a package:</p>
-			<p><a href="https://github.com/wanghailei/marktone.app/releases/download/v0.102.2/Marktone-x86_64.AppImage">↓ Marktone-x86_64.AppImage</a> <span class="muted">20.6 MB · <a href="https://github.com/wanghailei/marktone.app/releases/download/v0.102.2/Marktone-x86_64.AppImage.sha256">SHA-256</a></span><br>For a portable copy, make it executable with <code>chmod +x Marktone-x86_64.AppImage</code>, then run it. To install the AppImage with a menu entry and Markdown file associations, use <code>curl -fsSL https://marktone.app/install.sh | sh -s -- --appimage</code>.</p>
-			<p><a href="https://github.com/wanghailei/marktone.app/releases/download/v0.102.2/Marktone-x86_64.tar.gz">↓ Marktone-x86_64.tar.gz</a> <span class="muted">21.4 MB · <a href="https://github.com/wanghailei/marktone.app/releases/download/v0.102.2/Marktone-x86_64.tar.gz.sha256">SHA-256</a></span><br>Unpack it and run <code>marktone</code> in the unpacked folder; its desktop file and icon are beside it.</p>
+			<p><a href="https://github.com/wanghailei/marktone.app/releases/download/v0.103.0/Marktone-x86_64.AppImage">↓ Marktone-x86_64.AppImage</a> <span class="muted">20.4 MB · <a href="https://github.com/wanghailei/marktone.app/releases/download/v0.103.0/Marktone-x86_64.AppImage.sha256">SHA-256</a></span><br>For a portable copy, make it executable with <code>chmod +x Marktone-x86_64.AppImage</code>, then run it. To install the AppImage with a menu entry and Markdown file associations, use <code>curl -fsSL https://marktone.app/install.sh | sh -s -- --appimage</code>.</p>
+			<p><a href="https://github.com/wanghailei/marktone.app/releases/download/v0.103.0/Marktone-x86_64.tar.gz">↓ Marktone-x86_64.tar.gz</a> <span class="muted">21.2 MB · <a href="https://github.com/wanghailei/marktone.app/releases/download/v0.103.0/Marktone-x86_64.tar.gz.sha256">SHA-256</a></span><br>Unpack it and run <code>marktone</code> in the unpacked folder; its desktop file and icon are beside it.</p>
 		</section>
 
 		<section>
