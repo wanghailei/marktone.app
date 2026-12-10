@@ -1,22 +1,22 @@
 {
-	"version": "0.103.0",
+	"version": "0.104.0",
 	"notes": "https://marktone.app/download/",
-	"changes": "**New in 0.103.0**\n- When you close a document or switch files with unsaved edits, Marktone asks what to do in that document’s window. The prompt follows the Day or Night theme, keeps your edits in view, and defaults to Cancel so Return won’t discard them.\n- Save an unnamed document, keep editing, or explicitly discard it. If a save fails, Marktone shows which file failed and why, so you can retry or save elsewhere. When switching files in the sidebar, the prompt names the file you chose and keeps that choice while you decide.\n\n**Since 0.102.2 — verification**\n- **Apple silicon:** We installed the release DMG, launched Marktone, opened a Markdown file, and exercised the new prompts and real in-app upgrades using a staging feed. We did not verify that “Restarting…” appears, that an existing Dock pin persists, or that the old app reopens if replacement fails after exit.\n- **Linux x86-64:** The AppImage and tarball were checksummed, but installation, desktop launch, document opening and updating on native x86-64 Omarchy were not tested. No `.deb` is available for this release.\n- The automated suites passed on macOS and Linux ARM64. Those results do not cover the native x86-64 desktop journeys.",
+	"changes": "**New in 0.104.0**",
 	"assets": {
 		"macos-arm64": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.103.0/Marktone-arm64.dmg",
-			"sha256": "f643e1798501cdd22994e311bcf46ae80ab3610411a68577b754c8f2ec5e6f36",
-			"size": 14823936
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.104.0/Marktone-arm64.dmg",
+			"sha256": "86abc11323f871cfa96f1febd2a29a89657f2f148cfca187f58781adf94cec85",
+			"size": 14821210
 		},
 		"linux-x86_64-appimage": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.103.0/Marktone-x86_64.AppImage",
-			"sha256": "cb37ec032eaac22c7722f79f8f7af6cc7a78b5ffdf8c6d22b4a7613319908dae",
-			"size": 20408824
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.104.0/Marktone-x86_64.AppImage",
+			"sha256": "aaf3c9e5656fe1c9056e3430c913a5df5783ec6166345b10a57a75b3248d1bfa",
+			"size": 20404728
 		},
 		"linux-x86_64-tar": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.103.0/Marktone-x86_64.tar.gz",
-			"sha256": "884f99daa4cb6a4c6c0701b9d6ea2625bd8f8a910a19e778257fa4c4d9e1d75b",
-			"size": 21192491
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.104.0/Marktone-x86_64.tar.gz",
+			"sha256": "3b979e623a17774bb7cfce79bf06ac3407178352712f4019705acd9447b542b2",
+			"size": 21207050
 		}
 	}
 }
