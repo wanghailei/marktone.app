@@ -1,7 +1,7 @@
 {
 	"version": "0.104.0",
 	"notes": "https://marktone.app/download/",
-	"changes": "**New in 0.104.0**",
+	"changes": "**New in 0.104.0**\n- Click the version number at the bottom of a document to open Release Notes. The version you’re running comes first, followed by all 23 earlier releases back to 0.87.0.\n- Jump to a version in the Outline, search, zoom or copy text as you would in Help. Click the version again to return to the same window. Close it to resume editing where you left off.\n- The adjacent Update button still checks for updates. Clicking a notification or progress message does not open Release Notes.",
 	"assets": {
 		"macos-arm64": {
 			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.104.0/Marktone-arm64.dmg",
