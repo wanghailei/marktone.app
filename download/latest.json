@@ -1,22 +1,22 @@
 {
-	"version": "0.104.0",
+	"version": "0.105.0",
 	"notes": "https://marktone.app/download/",
-	"changes": "**New in 0.104.0**\n- Click the version number at the bottom of a document to open Release Notes. The version you’re running comes first, followed by all 23 earlier releases back to 0.87.0.\n- Jump to a version in the Outline, search, zoom or copy text as you would in Help. Click the version again to return to the same window. Close it to resume editing where you left off.\n- The adjacent Update button still checks for updates. Clicking a notification or progress message does not open Release Notes.",
+	"changes": "**New in 0.105.0**\n- Command-click a link on macOS or Ctrl-click it on Linux to open another local Markdown file in a new window, directly at the linked section. Links to the current document scroll in place, even if the link includes the filename.\n- If a linked file cannot be opened, Marktone tells you why without opening a blank window. If a section is missing in another file, the file opens at the top with a notice. A missing section in the current document leaves you in place.\n- Document notifications appear in the centre of the footer, leaving the version number or update progress visible on the right.\n- On macOS, the first document opens in a centred window rather than filling the desktop. New windows open slightly offset where space permits. Double-click empty space in the top bar to switch between the ordinary size and the available desktop.\n- The Apple silicon DMG is ad hoc signed and not notarised. Linux downloads are the x86-64 AppImage and tarball for Omarchy. There is no Debian package.",
 	"assets": {
 		"macos-arm64": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.104.0/Marktone-arm64.dmg",
-			"sha256": "86abc11323f871cfa96f1febd2a29a89657f2f148cfca187f58781adf94cec85",
-			"size": 14821210
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.105.0/Marktone-arm64.dmg",
+			"sha256": "9945ca0f1112967c1032ec8260d3af8f8a51fd96b18fc3f29cffe6d4a9765d15",
+			"size": 14928461
 		},
 		"linux-x86_64-appimage": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.104.0/Marktone-x86_64.AppImage",
-			"sha256": "aaf3c9e5656fe1c9056e3430c913a5df5783ec6166345b10a57a75b3248d1bfa",
-			"size": 20404728
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.105.0/Marktone-x86_64.AppImage",
+			"sha256": "abe4d246f4fdbe973d34023be4d3b357ca4e04c654fd873506769908a2fcb35e",
+			"size": 20437496
 		},
 		"linux-x86_64-tar": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.104.0/Marktone-x86_64.tar.gz",
-			"sha256": "3b979e623a17774bb7cfce79bf06ac3407178352712f4019705acd9447b542b2",
-			"size": 21207050
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.105.0/Marktone-x86_64.tar.gz",
+			"sha256": "8ba27571c3b333e706561800d737f88634721baa808f419473a4698cf7f51af5",
+			"size": 21223208
 		}
 	}
 }
