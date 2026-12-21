@@ -13,7 +13,7 @@ async function main() {
 	const { PRIVATE_REPOSITORY, PUBLIC_REPOSITORY, Releases, Site, Sync } = await import( "../lib/marktone.mjs" )
 	const sourceToken = process.env.SOURCE_TOKEN || undefined
 	if( process.env.GITHUB_ACTIONS && !sourceToken ) {
-		console.error( "The secret MARKTONE_RELEASES_TOKEN is not set, so the private repository's releases cannot be read. Add a token that may read wanghailei/marktone's contents as that secret in this repository's settings, then run the workflow again." )
+		console.error( "The secret MARKTONE_RELEASE_TOKEN is not set, so the private repository's releases cannot be read. Add a token that may read wanghailei/marktone's contents as that secret in this repository's settings, then run the workflow again." )
 		process.exit( 1 )
 	}
 	const sync = new Sync( {
