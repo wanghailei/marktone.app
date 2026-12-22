@@ -16,7 +16,7 @@ const PROGRAMS = [ "sha256sum", "tar", "gzip", "mktemp", "rm", "mkdir", "cp", "c
 // version, served from a folder by a `curl` that copies the file named by the address's last part. The tarball's program prints its
 // version, as `marktone --version` does. The AppImage stands in for a real one: run with --appimage-extract, it unpacks its menu entry
 // and icon into squashfs-root in the current folder, as an AppImage's runtime does; run otherwise, it prints its version.
-function machine( folder, { version = "0.42.0", checksum, tarball = true, without = [], system = "Linux", processor = "x86_64" } = {} ) {
+function machine( folder, { version = "0.42.0", feedVersion = version, checksum, tarball = true, without = [], system = "Linux", processor = "x86_64" } = {} ) {
 	const home = join( folder, "home" )
 	const web = join( folder, "web" )
 	const programs = join( folder, "programs" )
@@ -37,7 +37,7 @@ function machine( folder, { version = "0.42.0", checksum, tarball = true, withou
 	const asset = ( name ) => ( { url: `https://github.com/wanghailei/marktone.app/releases/download/v${ version }/${ name }`, sha256: checksum ?? digest( name ), size: 1 } )
 	const assets = { "macos-arm64": asset( "Marktone-arm64.dmg" ), "linux-x86_64-appimage": asset( "Marktone-x86_64.AppImage" ), ...( tarball ? { "linux-x86_64-tar": asset( "Marktone-x86_64.tar.gz" ) } : {} ) }
 	const changes = "**New in 0.42.0**\n- Braces `{ }` and \"quotes\" in the notes, and \"linux-x86_64-tar\" named."
-	writeFileSync( join( web, "latest.json" ), JSON.stringify( { version, notes: "https://marktone.app/download/", changes, assets }, null, "\t" ) + "\n" )
+	writeFileSync( join( web, "latest.json" ), JSON.stringify( { version: feedVersion, productVersion: feedVersion === version ? undefined : version, notes: "https://marktone.app/download/", changes, assets }, null, "\t" ) + "\n" )
 
 	// A program stood in for is written as a script of its own, never through a link to the machine's real one.
 	for( const program of PROGRAMS.filter( ( name ) => !without.includes( name ) ) ) symlinkSync( which( program ), join( programs, program ) )
@@ -82,6 +82,18 @@ test( "When it is run on Linux x86-64, the installer puts the program, its menu 
 		assert.equal( output, `Installed Marktone 0.42.0 in ${ program }, with its menu entry and icon.\n` )
 	} )
 } )
+
+for( const options of [ [], [ "--appimage" ] ] ) {
+	test( `The ${ options.length ? "AppImage" : "tarball" } installer uses the product version, not the compatibility version`, () => {
+		withinFolder( ( folder ) => {
+			const box = machine( folder, { version: "1.10", feedVersion: "1.10.0" } )
+			const { status, output } = run( "install.sh", box, { arguments: options } )
+			assert.equal( status, 0, output )
+			assert.match( output, /^Installed Marktone 1\.10 in / )
+			assert.match( execFileSync( installed( box.home )[ 0 ], [ "--version" ], { encoding: "utf8" } ), /^marktone 1\.10(?: |\n)/ )
+		} )
+	} )
+}
 
 test( "When the installer is run again, it replaces the installed Marktone with the latest, leaving one copy", () => {
 	withinFolder( ( folder ) => {

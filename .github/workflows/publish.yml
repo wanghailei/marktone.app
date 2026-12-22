@@ -38,7 +38,8 @@ jobs:
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Publish Marktone $(node -p 'require("./download/latest.json").version') on marktone.app"
+          version=$(node --input-type=module -e 'import { Feed } from "./lib/feed.mjs"; console.log(Feed.read("download/latest.json").version)')
+          git commit -m "Publish Marktone $version on marktone.app"
           git push
           gh api -X POST "repos/${{ github.repository }}/pages/builds"
         env:

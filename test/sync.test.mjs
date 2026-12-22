@@ -49,6 +49,34 @@ function withinSite( version, work ) {
 	return withinFolder( ( folder ) => work( siteWithFeed( folder, { version } ), folder ) )
 }
 
+for( const [ productVersion, version ] of [ [ "1.0", "1.0.0" ], [ "1.10", "1.10.0" ] ] ) {
+	test( `Marktone ${ productVersion } is published once and keeps both versions when its notes change`, () => {
+		withinSite( "0.109.0", ( site, folder ) => {
+			const destination = new Destination()
+			const path = join( folder, "download/latest.json" )
+			const sync = ( body ) => new Sync( { site, destination, source: new Source( privateRelease( { version: productVersion, body } ) ) } ).sync()
+			sync( "" )
+			const first = JSON.parse( readFileSync( path, "utf8" ) )
+			assert.equal( first.version, version )
+			assert.equal( first.productVersion, productVersion )
+			const changes = `**New in ${ productVersion }**\n- Updated notes.`
+			sync( changes )
+			assert.equal( destination.published.length, 1 )
+			assert.equal( destination.published[ 0 ].tag, `v${ productVersion }` )
+			assert.equal( destination.published[ 0 ].title, `Marktone ${ productVersion }` )
+			assert.deepEqual( JSON.parse( readFileSync( path, "utf8" ) ), { ...first, changes } )
+			for( const page of [ "index.html", "download/index.html" ] ) {
+				const text = readFileSync( join( folder, page ), "utf8" )
+				assert.ok( text.includes( `Version ${ productVersion }<` ), page )
+				for( const asset of Object.values( first.assets ) ) {
+					assert.ok( asset.url.includes( `/download/v${ productVersion }/` ), asset.url )
+					assert.ok( text.includes( `href="${ asset.url }"` ), page )
+				}
+			}
+		} )
+	} )
+}
+
 test( "When the newest release is already on the site, nothing is published", () => {
 	withinSite( "0.41.1", ( site ) => {
 		const destination = new Destination( { tags: [ "v0.41.1" ] } )

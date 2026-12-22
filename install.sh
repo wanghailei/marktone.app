@@ -42,7 +42,8 @@ install_marktone() {
 	# The feed is JSON on several lines. Joined into one, each value this needs is a quoted string after its key; each Linux package's
 	# object holds no braces of its own.
 	description=$( tr -d '\n' < "$temporary/latest.json" )
-	version=$( value version "$description" )
+	version=$( value productVersion "$description" )
+	[ -n "$version" ] || version=$( value version "$description" )
 	asset=$( printf '%s' "$description" | sed -n "s/.*\"linux-x86_64-$kind\"[[:space:]]*:[[:space:]]*{\([^}]*\)}.*/\1/p" )
 	[ -n "$asset" ] || refuse "marktone.app offers no Linux download at the moment. Try again later."
 
