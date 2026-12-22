@@ -1,23 +1,23 @@
 {
-	"version": "1.3.0",
-	"productVersion": "1.3",
+	"version": "1.0.0",
+	"productVersion": "1.0",
 	"notes": "https://marktone.app/download/",
-	"changes": "**New in 1.3**\n- In Night, highlights now use black text on pale gold instead of bright yellow. Highlighted links keep their underline. Day keeps its yellow highlights.\n- To see the filename and path, move the pointer over the empty row just above the document. Move away to hide them again. The text stays in place. Find and Replace still use the same row.\n- Update messages show the two-part product version, even when the update feed includes a trailing zero for older apps.\n- The Apple silicon DMG is ad hoc signed and not notarised. The Linux downloads are the x86-64 AppImage and tarball for Omarchy. No Debian package is distributed.",
+	"changes": "**New in 1.0**\n- Choose how much detail to show in Outline. Click H2 for the main sections, H3 for sections and subsections, or a deeper level to see more. Outline starts at H3 when available and offers only the levels in your document.\n- H1 titles stay in the document but no longer appear in Outline. Click any listed heading to jump to it.\n- Release numbers now use generation.revision, starting at 1.0.",
 	"assets": {
 		"macos-arm64": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v1.3/Marktone-arm64.dmg",
-			"sha256": "99b81f285be4c7751e798bb3f5443085dca661f8aa86b4a94925fabfd343c709",
-			"size": 14687220
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v1.0/Marktone-arm64.dmg",
+			"sha256": "bc982cfab2a85be81cae3fbdd841b4cf9f03ab3cd10b7fb6df6b09501f6e6694",
+			"size": 14690498
 		},
 		"linux-x86_64-appimage": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v1.3/Marktone-x86_64.AppImage",
-			"sha256": "78aac8cdee94b18801df91a2e8dc4ccd2bd96da99959c1095a47a0aead337290",
-			"size": 20687352
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v1.0/Marktone-x86_64.AppImage",
+			"sha256": "15665d0e8aa26db9c4d8452cbb50e8332e0c0f2a1434778cadf0d8ad6c0b2137",
+			"size": 20433400
 		},
 		"linux-x86_64-tar": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v1.3/Marktone-x86_64.tar.gz",
-			"sha256": "15264f9cd21baa2a4f484e43bc93a331ed17f2a5e09d55c3ede926b52fe278aa",
-			"size": 21515178
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v1.0/Marktone-x86_64.tar.gz",
+			"sha256": "2730fe6e6ce1f504df1bed0ee6d663637a438b1ef9bc605c30aabbe8187afe93",
+			"size": 21241327
 		}
 	}
 }
