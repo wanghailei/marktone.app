@@ -1,22 +1,23 @@
 {
-	"version": "0.109.0",
+	"version": "1.0.0",
+	"productVersion": "1.0",
 	"notes": "https://marktone.app/download/",
-	"changes": "**New in 0.109.0**\n- Turn on “Open files in read-only mode by default” in Settings to open existing files in Read. The switch is off by default. New files always start in Edit. You can still add or remove highlights in Read.\n- When you open the file list, Outline or Settings, its icon changes to ×. Click × to close that panel. With Auto-hide on, the × stays visible when the other toolbar icons fade.\n- The pencil for switching between Read and Edit now sits to the right of Insert Skeleton. The address above the document stays blank until the file has a name.\n- The Apple silicon DMG is ad hoc signed and not notarised. The Linux downloads are the x86-64 AppImage and tarball for Omarchy. No Debian package is distributed.",
+	"changes": "**New in 1.0**\n- Choose how much detail to show in Outline. Click H2 for the main sections, H3 for sections and subsections, or a deeper level to see more. Outline starts at H3 when available and offers only the levels in your document.\n- H1 titles stay in the document but no longer appear in Outline. Click any listed heading to jump to it.\n- Release numbers now use generation.revision, starting at 1.0.",
 	"assets": {
 		"macos-arm64": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.109.0/Marktone-arm64.dmg",
-			"sha256": "ec56770a828788b90984afcb92007b27eeb04e9793315f35cdefa30783d05195",
-			"size": 14963857
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v1.0/Marktone-arm64.dmg",
+			"sha256": "bc982cfab2a85be81cae3fbdd841b4cf9f03ab3cd10b7fb6df6b09501f6e6694",
+			"size": 14690498
 		},
 		"linux-x86_64-appimage": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.109.0/Marktone-x86_64.AppImage",
-			"sha256": "2fa671449c028e20b035aa40d7f01ef9b1f3a763ab1d7e91b1bbf58e4ecd3703",
-			"size": 20683256
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v1.0/Marktone-x86_64.AppImage",
+			"sha256": "15665d0e8aa26db9c4d8452cbb50e8332e0c0f2a1434778cadf0d8ad6c0b2137",
+			"size": 20433400
 		},
 		"linux-x86_64-tar": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.109.0/Marktone-x86_64.tar.gz",
-			"sha256": "bac8638232a7782144b301ab4dfa0eda7a4c3b273fe3ba7790525a5ebe04b489",
-			"size": 21531461
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v1.0/Marktone-x86_64.tar.gz",
+			"sha256": "2730fe6e6ce1f504df1bed0ee6d663637a438b1ef9bc605c30aabbe8187afe93",
+			"size": 21241327
 		}
 	}
 }
