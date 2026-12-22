@@ -1,22 +1,22 @@
 {
-	"version": "0.105.0",
+	"version": "0.106.0",
 	"notes": "https://marktone.app/download/",
-	"changes": "**New in 0.105.0**\n- Command-click a link on macOS or Ctrl-click it on Linux to open another local Markdown file in a new window, directly at the linked section. Links to the current document scroll in place, even if the link includes the filename.\n- If a linked file cannot be opened, Marktone tells you why without opening a blank window. If a section is missing in another file, the file opens at the top with a notice. A missing section in the current document leaves you in place.\n- Document notifications appear in the centre of the footer, leaving the version number or update progress visible on the right.\n- On macOS, the first document opens in a centred window rather than filling the desktop. New windows open slightly offset where space permits. Double-click empty space in the top bar to switch between the ordinary size and the available desktop.\n- The Apple silicon DMG is ad hoc signed and not notarised. Linux downloads are the x86-64 AppImage and tarball for Omarchy. There is no Debian package.",
+	"changes": "**New in 0.106.0**\n- To add a Subtitle, write a separate paragraph such as `***The last run***` immediately below a level-one heading. Leave a blank line before the body. The Subtitle uses bold italics in the body text’s size and colour and sits in the space already below the title. Longer text wraps instead of being cut off.\n- Existing paragraphs formatted this way also use the new layout. Ordinary introductions, italic dedications and section headings are unchanged. The Subtitle stays out of the Outline and appears in HTML and PDF exports.\n- If Marktone cannot parse your settings, it keeps a copy of the original file before saving new preferences. If it cannot preserve the original, it leaves the file untouched.\n- The Apple silicon DMG is ad hoc signed and not notarised. Linux downloads are the x86-64 AppImage and tarball for Omarchy. There is no Debian package.",
 	"assets": {
 		"macos-arm64": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.105.0/Marktone-arm64.dmg",
-			"sha256": "9945ca0f1112967c1032ec8260d3af8f8a51fd96b18fc3f29cffe6d4a9765d15",
-			"size": 14928461
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.106.0/Marktone-arm64.dmg",
+			"sha256": "73d7ae9836f27949ad505063372d031ff2096f6099d8051e594b737cd3e6a21a",
+			"size": 14647677
 		},
 		"linux-x86_64-appimage": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.105.0/Marktone-x86_64.AppImage",
-			"sha256": "abe4d246f4fdbe973d34023be4d3b357ca4e04c654fd873506769908a2fcb35e",
-			"size": 20437496
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.106.0/Marktone-x86_64.AppImage",
+			"sha256": "51da5823c63c82e423b0c47b803f7260a6016e33b335736615ffdd85c352ba93",
+			"size": 20675064
 		},
 		"linux-x86_64-tar": {
-			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.105.0/Marktone-x86_64.tar.gz",
-			"sha256": "8ba27571c3b333e706561800d737f88634721baa808f419473a4698cf7f51af5",
-			"size": 21223208
+			"url": "https://github.com/wanghailei/marktone.app/releases/download/v0.106.0/Marktone-x86_64.tar.gz",
+			"sha256": "a23ef76d52409fcaf0ad25db59bbc408b929c85b12065f5e50af2376f52844d5",
+			"size": 21507980
 		}
 	}
 }
